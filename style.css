@@ -1,0 +1,355 @@
+* {
+	padding: 0;
+	margin: 0;
+
+}
+
+body {
+	background-color: white;
+	font-family: sans-serif;
+
+}
+
+header {
+	display: flex;
+	height: auto;
+}
+
+.header-sec {
+	background-color: black;
+	height: 80px;
+}
+
+.header-sec img {
+	height: 50px;
+	width: 80px;
+	border-radius: 100%;
+	margin-left: 25px;
+	margin-top: 10px;
+}
+
+.para1 {
+	margin-bottom: 20px;
+	font-size: 20px
+}
+
+.nav-bar ul {
+	display: flex;
+
+}
+
+.nav-links {
+	margin-left: 300px;
+	list-style: none;
+
+}
+
+.nav-links li {
+	margin-top: 30px;
+	height: 30px;
+	margin-left: 130px;
+	border-radius: 20px;
+	padding: 0px 5px;
+	transition: .5s;
+}
+
+
+.nav-links li:hover {
+	background-color: indigo;
+	padding: 3px 20px 0px 20px;
+
+}
+
+.nav-links a {
+	font-size: 20px;
+	text-decoration: none;
+	color: whitesmoke;
+
+}
+
+.main {
+
+	display: block;
+
+
+}
+
+.main h1 {
+	text-align: center;
+	margin-top: 20px;
+
+}
+
+.main p {
+	text-align: center;
+	margin-top: 30px;
+}
+
+.course-card {
+	background-color: lightblue;
+	display: flex;
+	flex-wrap: wrap;
+	height: auto
+}
+
+.courses {
+	margin-top: 20px;
+	width: 322px;
+	height: 430px;
+	margin-left: 50px;
+	margin-bottom: 20px;
+	border: 1px solid transparent;
+	border-radius: 5%;
+	transition: .5s;
+}
+
+.courses img {
+	height: 197px;
+	width: 321px;
+
+	border-radius: 20px
+}
+
+.fa-globe {
+	color: blue;
+	font-size: 15px;
+	margin-left: 30px;
+	margin-top: 25px;
+}
+
+.fa-globe span {
+	color: grey;
+	font-size: 15px;
+	margin-left: 5px;
+	font-family: serif;
+}
+
+.fa-clock {
+	color: grey;
+	font-size: 15px;
+	margin-left: 5px;
+}
+
+.fa-clock span {
+	font-size: 15px;
+	margin-left: 5px;
+	font-family: serif;
+}
+
+
+
+.courses h2 {
+	font-size: 20px;
+	margin-top: 10px;
+	margin-left: 25px;
+
+}
+
+.courses a {
+	text-decoration: none;
+	color: black;
+}
+
+.review {
+	display: flex;
+
+}
+
+.star {
+	margin-left: 20px;
+	font-size: 14px;
+	padding-top: 20px;
+	color: gold;
+
+}
+
+.review h4 {
+	font-size: 14px;
+	margin-top: 20px;
+	margin-left: 5px;
+}
+
+
+.fee {
+	margin-right: 180px;
+	margin-top: 2px;
+}
+
+.course-price {
+	display: flex;
+}
+
+.course-price h3 {
+	background: #EEAECA;
+	background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+	margin-left: 70px;
+	margin-top: 10px;
+	padding-right: 10px;
+	padding-left: 10px;
+	border-radius: 20px;
+}
+
+
+.courses:hover {
+	border: 1px solid black;
+	box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.3);
+	margin: 30 0 0 50
+}
+
+hr {
+	margin-top: 20px;
+	height: 5px;
+	background-color: palevioletred;
+}
+.infosec{
+	color: darkmagenta;
+	text-align: center;
+	margin-bottom: 20px
+	
+}
+.form {
+	background: #000000;
+	background: linear-gradient(153deg, rgba(0, 0, 0, 0.94) 0%, rgba(46, 18, 102, 1) 100%);
+	
+	
+}
+
+form {
+	align-content: center
+	background: #000000;
+	background: linear-gradient(153deg, rgba(0, 0, 0, 0.94) 0%, rgba(46, 18, 102, 1) 100%);
+	height: 670px;
+	width: 700px;
+	margin-left: 400px;
+	box-shadow: 1px 0px 25px  rgba(152, 422, 121, 0.5);
+
+}
+
+form h2 {
+	color: goldenrod;
+	text-align: center;
+	padding-top: 15px;
+	font-weight: bolder
+}
+
+form p {
+	color: white;
+	margin-left: -120px;
+	font-size: 15px;
+	font-weight: bold;
+
+
+}
+
+form p input {
+	height: 25px;
+	width: 350px;
+	background-color: lavender;
+}
+
+
+form h4 {
+	font-size: 20px;
+	margin-left: 10px;
+	margin-top: 20px;
+	color: white;
+
+}
+
+
+form h3 {
+	font-size: 25px;
+	margin-top: 50px;
+	margin-left: 45px;
+	margin-bottom: 10px;
+	color: white;
+}
+
+form input {
+	margin-left: 10px;
+
+}
+
+form #vid {
+	margin-top: 5px
+}
+
+form input[type="submit"] {
+	margin-left: 570px;
+	margin-top: 26px;
+	height: 39px;
+	width: 100px;
+	font-size: 20px;
+	background: #000000;
+	background: linear-gradient(153deg, rgba(0, 0, 0, 0.94) 0%, rgba(46, 18, 102, 1) 100%);
+
+	border: 1px solid gold;
+	color: darkgoldenrod
+}
+
+
+
+form input[type="checkbox"] {
+	margin-left: 30px;
+	margin-top: 20px;
+}
+
+form input[type="radio"] {
+	margin-left: 30px;
+	margin-top: 20px;
+
+}
+
+form label {
+	color: bisque
+}
+
+table {
+	margin-left: 240px;
+	margin-top: 80px;
+	width: 1000px;
+	color: white;
+	border: 1px solid black;
+	box-shadow: 1px 0px 20px  rgba(221, 160, 221, 0.5);
+}
+
+table  th {
+	height:45px;
+	font-size: 25px;
+
+}
+
+table tr td{
+	height: 35px;
+	text-align: center
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
